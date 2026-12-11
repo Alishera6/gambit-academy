@@ -1,0 +1,11 @@
+{
+  "name": "gambit-academy",
+  "version": "1.0.0",
+  "description": "Gambit Academy - online chess school. Assignment 1: Node.js server built with the http, fs and path modules only.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Duisenbek Alisher (IT-2514)",
+  "license": "ISC"
+}
