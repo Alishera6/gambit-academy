@@ -1,9 +1,9 @@
 // Gambit Academy - Assignment 1
-// A web server built ONLY with Node.js built-in modules: http, fs, path.
+// A web server built ONLY with Node.js built-in modules
 
-const http = require('http');
-const fs = require('fs');
-const path = require('path');
+const http = require('http'); //creates server
+const fs = require('fs'); //reads files
+const path = require('path');// builds fail paths
 
 const PORT = process.env.PORT || 3000;
 
