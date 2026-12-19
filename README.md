@@ -94,6 +94,3 @@ gambit-academy/
 - All user input shown in HTML is escaped (protection against XSS)
 - Same navigation and dark theme on every page
 
-## Use of AI tools
-
-I used an AI assistant (Claude by Anthropic) to help plan the assignment, generate the initial code and explain how Express, middleware, routing and form handling work. I reviewed, ran and tested all code myself and I can explain every part of it during the defense.
