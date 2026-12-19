@@ -27,8 +27,8 @@
       <div>
         <p class="eyebrow">Online chess school</p>
         <h1>Master chess, <em>one move at a time</em></h1>
-        <p class="lead">Gambit Academy is a backend web application for an online chess school: courses and lessons, coaches, daily puzzles and student accounts. This is the first stage of the project, a Node.js server built without any frameworks.</p>
-        <a class="btn" href="/about">Learn more</a>
+        <p class="lead">Gambit Academy is a backend web application for an online chess school: courses and lessons, coaches, daily puzzles and student accounts. This version is built with Express.js, middleware, routes and controllers.</p>
+        <a class="btn" href="/contact">Contact us</a>
       </div>
       <div class="board" aria-hidden="true">&#9822;</div>
     </section>
@@ -45,9 +45,23 @@
       <div class="card"><h3>Duisenbek Alisher</h3><p>Group IT-2514 &middot; Developer (solo project)</p></div>
     </div>
 
+    <h2>Try the routes</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Search (query parameter)</h3>
+        <form class="inline-form" action="/search" method="GET">
+          <input type="text" name="q" placeholder="e.g. sicilian defense" aria-label="Search query">
+          <button type="submit">Search</button>
+        </form>
+      </div>
+      <div class="card">
+        <h3>Item (route parameter)</h3>
+        <p><a href="/item/1">/item/1</a> &middot; <a href="/item/42">/item/42</a> &middot; <a href="/item/sicilian">/item/sicilian</a></p>
+      </div>
+    </div>
+
     <h2>Planned features</h2>
     <ul class="features">
-      <li>Express.js server with MVC structure (routes and controllers)</li>
       <li>Courses, lessons and coaches with full CRUD operations</li>
       <li>PostgreSQL and MongoDB data storage</li>
       <li>RESTful API with validation and centralized error handling</li>
@@ -56,13 +70,12 @@
       <li>External chess API integration (daily puzzles)</li>
       <li>Deployment to a cloud platform with Git and GitHub</li>
     </ul>
-
   </main>
 
   <footer class="site-footer">
     <div class="container">
       <span>&copy; 2026 Gambit Academy</span>
-      <span>Web Technologies 2 (Back End) &middot; Assignment 1</span>
+      <span>Web Technologies 2 (Back End) &middot; Assignment 2</span>
     </div>
   </footer>
 </body>

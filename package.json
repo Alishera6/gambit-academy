@@ -1,11 +1,14 @@
 {
   "name": "gambit-academy",
-  "version": "1.0.0",
-  "description": "Gambit Academy - online chess school. Assignment 1: Node.js server built with the http, fs and path modules only.",
-  "main": "server.js",
+  "version": "2.0.0",
+  "description": "Gambit Academy - online chess school. Assignment 2: Express app with routes, controllers, middleware and a contact form.",
+  "main": "app.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node app.js"
   },
   "author": "Duisenbek Alisher (IT-2514)",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
 }

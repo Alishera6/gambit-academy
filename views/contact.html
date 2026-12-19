@@ -25,23 +25,34 @@
   <main class="container">
     <p class="eyebrow">Contact</p>
     <h1>Contact the <em>team</em></h1>
-    <p class="lead">Questions about the project? Reach out to the team using the details below.</p>
+    <p class="lead">Send us a message. Every field is required.</p>
+
+    <form class="form" action="/contact" method="POST" novalidate>
+{{{alert}}}
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" value="{{name}}" autocomplete="name">
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" value="{{email}}" autocomplete="email">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6">{{message}}</textarea>
+
+      <button type="submit">Send message</button>
+    </form>
 
     <h2>Team contacts</h2>
     <table>
-      <tr><th>Name</th><td>Duisenbek Alisher</td></tr>
-      <tr><th>Group</th><td>IT-2514</td></tr>
+      <tr><th>Name</th><td>Duisenbek Alisher (IT-2514)</td></tr>
       <tr><th>Email</th><td><a href="mailto:a.duisenbek06@mail.ru">a.duisenbek06@mail.ru</a></td></tr>
       <tr><th>GitHub</th><td><a href="https://github.com/Alishera6" target="_blank" rel="noopener noreferrer">github.com/Alishera6</a></td></tr>
-      <tr><th>University</th><td>Astana IT University, Astana, Kazakhstan</td></tr>
     </table>
-
   </main>
 
   <footer class="site-footer">
     <div class="container">
       <span>&copy; 2026 Gambit Academy</span>
-      <span>Web Technologies 2 (Back End) &middot; Assignment 1</span>
+      <span>Web Technologies 2 (Back End) &middot; Assignment 2</span>
     </div>
   </footer>
 </body>

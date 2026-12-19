@@ -164,3 +164,44 @@ tr:last-child th, tr:last-child td { border-bottom: 0; }
   .hero { grid-template-columns: 1fr; }
   .board { max-width: 240px; }
 }
+
+/* ---------- Forms (Assignment 2) ---------- */
+label { display: block; margin: 1rem 0 .35rem; font-weight: 600; }
+input, textarea {
+  width: 100%;
+  padding: .7rem .9rem;
+  background: var(--surface-2);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font: inherit;
+}
+input:focus, textarea:focus { outline: 2px solid var(--accent); border-color: transparent; }
+textarea { resize: vertical; }
+button {
+  margin-top: 1.2rem;
+  padding: .7rem 1.6rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--accent-strong);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .2s;
+}
+button:hover { background: var(--accent); }
+.form {
+  max-width: 560px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.2rem 1.6rem 1.6rem;
+}
+.inline-form { display: flex; gap: .6rem; align-items: center; }
+.inline-form button { margin-top: 0; }
+.result { margin-top: 1.5rem; max-width: 560px; }
+.alert { border-radius: 10px; padding: .8rem 1rem; margin-top: 1rem; }
+.alert ul { margin: .4rem 0 0; padding-left: 1.2rem; }
+.alert-error { background: rgba(224, 82, 82, .12); border: 1px solid #e05252; color: #ffb4b4; }
+code { background: var(--surface-2); padding: .1rem .4rem; border-radius: 4px; }
